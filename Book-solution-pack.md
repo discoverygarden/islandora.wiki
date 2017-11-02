@@ -1,2 +1,0 @@
-* May 02 meeting - https://github.com/Islandora/islandora/wiki/Book-Solution-Pack-Roadmap---May-2,-2012
-* May 16 meeting - https://github.com/Islandora/islandora/wiki/Book-Solution-Pack-Roadmap-May-16,-2012
