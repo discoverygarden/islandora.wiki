@@ -1,0 +1,1 @@
+This wiki contains information relevant to the porting of Islandora to Drupal 8.
