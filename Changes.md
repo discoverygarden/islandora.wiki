@@ -1,8 +1,9 @@
 # GUI Changes
 
 * The legacy sparql collection view is no more.
-*Configuring Solr fields is only allowed on those fields that have been saved to the DB.
-*The 'reset' functionality has been removed from admin screens.  If you need to reset please reinstall the module.
+* Configuring Solr fields is only allowed on those fields that have been saved to the DB.
+* The 'reset' functionality has been removed from admin screens.  If you need to reset please reinstall the module.
+* Search breadcrumbs have been [removed](https://github.com/discoverygarden/islandora_solr/pull/8).
 
 # API Changes
 
