@@ -19,6 +19,7 @@
 * the undo_submit callback used in forms will now will call undoSubmit on form classes
 * derivative logging no longer uses 'watchdog' but 'log'
 * the hook islandora_solr_query_blocks has been removed
+* viewer configuration now takes a route name
 
 ## Function changes
 
@@ -55,6 +56,10 @@
 * islandora_solr_facet_wrapper theme has been removed
 * In some places where function calls have been made in templates they have been replaced by variables.
 * When porting theme work one should make sure reference the base D8 templates.
+
+## Misc
+
+* We [introduced](https://github.com/discoverygarden/islandora/pull/18) a setter for viewer information.
 
 # Other
 
