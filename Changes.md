@@ -60,6 +60,7 @@
 ## Misc
 
 * We [introduced](https://github.com/discoverygarden/islandora/pull/18) a setter for viewer information.
+* The default default users/roles for the XACML editor have been removed as they were inaccurate and posed a security risk.
 
 # Other
 
