@@ -24,6 +24,7 @@
 ## Function changes
 
 * islandora_user_access() has became islandora_user_access_check due to a hook collision
+* islandora_system_settings_form_default_value has been removed
 
 ## Removed functions
 
