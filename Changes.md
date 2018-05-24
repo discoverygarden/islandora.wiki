@@ -10,7 +10,7 @@
 * Many functions have been moved to classes due to Drupal 8 design patterns.
 * Many classes have moved due to Drupal 8 design patterns.
 * islandora_get_object_token has moved to Drupal\islandora\Authentication\Provider\TokenAuth::getObjectToken
-** the token parameter is now 'islandora_token'
+  * the token parameter is now 'islandora_token'
 
 
 ## Hook changes
