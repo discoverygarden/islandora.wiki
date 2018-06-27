@@ -11,7 +11,8 @@
 * Many classes have moved due to Drupal 8 design patterns.
 * islandora_get_object_token has moved to Drupal\islandora\Authentication\Provider\TokenAuth::getObjectToken
   * the token parameter is now 'islandora_token'
-
+* islandora_view_object has moved to Drupal\islandora\Controller\DefaultController::viewObject with a Request object as a second parameter.
+  * the Request object can be gotten with Drupal::request()
 
 ## Hook changes
 
