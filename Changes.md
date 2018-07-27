@@ -57,6 +57,7 @@
 * islandora_solr_admin_primary_display theme has been removed
 * islandora_solr_admin_fields theme has been removed
 * islandora_solr_facet_wrapper theme has been removed
+* islandora_basic_collection_wrapper template is no more
 * In some places where function calls have been made in templates they have been replaced by variables.
 * When porting theme work one should make sure reference the base D8 templates.
 
